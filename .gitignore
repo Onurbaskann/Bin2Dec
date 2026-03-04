@@ -1,0 +1,9 @@
+[root]/bin/
+[root]/obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+bin/
+obj/
